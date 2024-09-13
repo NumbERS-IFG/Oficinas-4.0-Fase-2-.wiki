@@ -1,5 +1,17 @@
 # Oficina 4.0 Fase 2 - Monitoramento de Idosos e Pessoas com Comorbidades ![favicon](https://github.com/user-attachments/assets/f0a4eb7a-ffa8-4cad-9f5f-9dbc6d6e78f9)
 
+## Sumário
+
+1. [Visão Geral do Projeto](#visão-geral-do-projeto)
+2. [Objetivo Principal](#objetivo-principal)
+3. [Arquitetura do Sistema](#arquitetura-do-sistema)
+4. [Instalação e Configuração](#instalação-e-configuração)
+5. [Documentação Técnica](#documentação-técnica)
+6. [Guias de Uso](#guias-de-uso)
+7. [Testes e Validação](#testes-e-validação)
+8. [Contribuições](#contribuições)
+9. [FAQ](#faq)
+10. [Contato](#contato)
 ## Objetivo do Projeto
 
 Este projeto tem como objetivo **desenvolver e implementar soluções tecnológicas** inovadoras para **monitorar e auxiliar idosos e pessoas com comorbidades** em um ambiente de cidade inteligente.
