@@ -1,33 +1,24 @@
-
-# Estrutura do Projeto ![favicon](https://github.com/user-attachments/assets/f0a4eb7a-ffa8-4cad-9f5f-9dbc6d6e78f9)
-####  Aqui está uma visão geral da estrutura do projeto e os principais módulos a serem desenvolvidos.
-
-## Módulos
-
-### Monitoramento de Saúde
-
-Dispositivos vestíveis para monitoramento de sinais vitais (frequência cardíaca, pressão arterial, etc.).
-
-Sensores para monitoramento de atividades diárias e localização.
-
- ### Sistema de Alerta:
-
-Configuração de alertas automáticos para situações de emergência.
-Comunicação com cuidadores e serviços de emergência.
-
-### Análise e Processamento de Dados:
+## Arquitetura do Sistema ![favicon](https://github.com/user-attachments/assets/fb211efb-1e88-4d57-86db-ec6201915ff2)
 
 
-Coleta e análise de dados de saúde e atividades.
-Algoritmos de detecção precoce de problemas de saúde.
+### Visão Geral da Arquitetura
 
-### Interface de Usuário:
+A arquitetura do sistema é composta por diversos componentes que trabalham em conjunto para oferecer uma solução integrada de monitoramento e suporte.
 
-Aplicativo para usuários finais (idosos e cuidadores) e painel para profissionais de saúde.
-Relatórios e gráficos para acompanhamento do estado de saúde.
+#### Componentes Principais:
 
-### Integração com Serviços Urbanos:
+1. **Dispositivos Vestíveis:**
+   - **Descrição:** Dispositivos que monitoram sinais vitais e atividades diárias.
+   - **Tecnologias:** Sensores de frequência cardíaca, pressão arterial, GPS, etc.
 
-Coordenação com hospitais, clínicas e serviços de emergência.
-Integração com infraestrutura de transporte e serviços de saúde.
+2. **Sensores:**
+   - **Descrição:** Sensores instalados para monitorar condições e segurança.
+   - **Tecnologias:** Sensores de movimento, temperatura, umidade.
 
+3. **Plataforma de Análise:**
+   - **Descrição:** Sistema para coleta e análise de dados.
+   - **Tecnologias:** Algoritmos de aprendizado de máquina, análise preditiva.
+
+4. **Sistema de Alerta e Comunicação:**
+   - **Descrição:** Módulo para emitir alertas e comunicar-se com cuidadores e serviços de emergência.
+   - **Tecnologias:** Notificações push, SMS, e-mail.
