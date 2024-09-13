@@ -3,7 +3,7 @@
 ## Sumário
 
 1. [Visão Geral do Projeto](#visão-geral-do-projeto)
-2. [Objetivo do Projeto](#objetivo-projeto)
+2. [Objetivo do Projeto](#objetivo do projeto)
 3. [Arquitetura do Sistema](#arquitetura-do-sistema)
 4. [Instalação e Configuração](#instalação-e-configuração)
 5. [Documentação Técnica](#documentação-técnica)
