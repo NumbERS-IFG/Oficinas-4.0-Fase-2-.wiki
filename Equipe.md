@@ -1,4 +1,5 @@
-# Equipe
+# Equipe ![favicon](https://github.com/user-attachments/assets/fffce1c3-fa4a-4319-b6e9-d2db7e3d41e5)
+
 
 
 ## Descrição 
