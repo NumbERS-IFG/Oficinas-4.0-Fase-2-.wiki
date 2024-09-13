@@ -6,14 +6,16 @@
    ### Conheça os membros da equipe envolvidos no projeto e suas funções.
 
 ### Membros da Equipe
-
-## Maria Eduarda Mendonça 
-###  Pesquisadora
 ## Italo Gabriel
 ### Desenvolvedor/Gerente
-## Pedro Ramalho 
-###  Analista
 ## Yandra Morais
 ### Desenvolvedora 
+## Pedro Ramalho 
+###  Analista
+## Maria Eduarda Mendonça 
+###  Pesquisadora
+
+
+
 ## Lucas Rodrigues 
 ###  Pesquisador 
