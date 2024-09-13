@@ -1,5 +1,6 @@
 
 ## Visão Geral do Projeto
+![favicon](https://github.com/user-attachments/assets/f0a4eb7a-ffa8-4cad-9f5f-9dbc6d6e78f9)
 
 ### O projeto visa utilizar tecnologias de Cidades Inteligentes para criar soluções que monitoram e auxiliam idosos e pessoas com comorbidades. Isso inclui a integração de dispositivos vestíveis, sensores, e sistemas de análise de dados para proporcionar uma vida mais segura e saudável.
 
