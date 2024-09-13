@@ -1,4 +1,4 @@
-## Arquitetura do Sistema ![favicon](https://github.com/user-attachments/assets/fb211efb-1e88-4d57-86db-ec6201915ff2)
+## Arquitetura do Sistema  ![favicon](https://github.com/user-attachments/assets/fb211efb-1e88-4d57-86db-ec6201915ff2)
 
 
 ### Visão Geral da Arquitetura
