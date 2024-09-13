@@ -1,4 +1,4 @@
-## Estrutura do Projeto
+# Estrutura do Projeto ![favicon](https://github.com/user-attachments/assets/f0a4eb7a-ffa8-4cad-9f5f-9dbc6d6e78f9)
 ####  Aqui está uma visão geral da estrutura do projeto e os principais módulos a serem desenvolvidos.
 
 ## Módulos
